@@ -37,8 +37,22 @@ window.SITE_DATA = {
   ],
   "articles": [
     {
-      "id": "siac-rules-2025-ai-tribunal-secretaries",
+      "id": "the-fourth-arbitrator-a-functional-approach-to-t-mxyeysx5",
+      "title": "The Fourth \"Arbitrator\"? A Functional Approach to Tribunal Secretaries, Generative AI, and Non-Delegation",
+      "summary": "Generative AI is increasingly used in international commercial arbitration for administrative, financial, and drafting tasks, raising significant concerns regarding confidentiality, output verification, and the arbitrator’s personal duty to decide (intuitu personae). This paper will pair the regulation of human tribunal secretaries with arbitral AI use while evaluating it through a functional breakdown of an award into four distinct categories before proposing a functional approach to regulating the use of AI for arbitral institutions.",
+      "author": "Natdhanai Adulyteerakij",
+      "category": "Arbitration",
+      "date": "22 December 2026",
+      "readTime": "40 minutes read",
+      "docUrl": "https://docs.google.com/document/d/1AsNr9fEzQR6shciWiZngfCAqYeHxv_xVEdU5NvLy8jY/edit?usp=sharing",
+      "takeaways": [],
+      "body": "",
       "featured": true,
+      "coverImage": ""
+    },
+    {
+      "id": "siac-rules-2025-ai-tribunal-secretaries",
+      "featured": false,
       "category": "Arbitration",
       "title": "SIAC Rules 2025 and the Non-Delegable Mandate: Drawing the Line on AI Tribunal Secretaries",
       "summary": "As arbitral tribunals adopt generative AI for chronology synthesis and document triage, practitioners face a familiar due-process tension. This analysis evaluates where administrative efficiency ends and impermissible delegation begins under SIAC practice and the New York Convention.",
