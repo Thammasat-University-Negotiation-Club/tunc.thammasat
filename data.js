@@ -33,6 +33,20 @@ window.SITE_DATA = {
       "role": "Editor / Deputy Director of Academic Affairs",
       "bio": "Faculty of Law, Thammasat University. Writer, researcher, institutional arbitration commentary.",
       "photo": ""
+    },
+    {
+      "id": "eb-mxyg18l3",
+      "name": "Chayanis Taweedech",
+      "role": "Editor",
+      "bio": "Faculty of Law, Thammasat University.",
+      "photo": ""
+    },
+    {
+      "id": "eb-mxyg19r3",
+      "name": "Natthaya Pornpilaisawad",
+      "role": "Editor",
+      "bio": "Faculty of Law, Thammasat University.",
+      "photo": ""
     }
   ],
   "articles": [
