@@ -395,10 +395,9 @@ function renderHomeView() {
 
           <!-- Filter Bar with Sharp Active Underline -->
           <div class="flex flex-wrap items-center justify-between md:justify-end gap-6">
-            <div class="flex items-center gap-6 -mb-[17px]">
-              ${['All', 'Arbitration', 'Mediation', 'Negotiation'].map(cat => `
-                <button
-                  type="button"
+          <div class="flex flex-wrap items-center gap-x-6 gap-y-2 -mb-[17px]">
+          ${['All', 'Arbitration', 'Mediation', 'Negotiation', 'Guest Articles', 'Foreign Publications'].map(cat => `                <button
+                type="button"
                   onclick="setCategory('${cat}')"
                   class="pb-4 text-xs font-medium uppercase tracking-[0.1em] border-b-2 transition-colors ${
                     activeCategory === cat
