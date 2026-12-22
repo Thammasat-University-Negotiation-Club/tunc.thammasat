@@ -279,7 +279,7 @@ function renderArticlesTab() {
           <label class="block text-xs font-semibold uppercase tracking-[0.08em] text-graphite mt-4">
             <span>Category</span>
             <select name="category" class="mt-1.5 w-full border border-hairline focus:border-ink focus:outline-none p-2.5 text-sm font-normal normal-case tracking-normal text-ink bg-white">
-              ${['Arbitration', 'Mediation', 'Negotiation'].map(c => `<option ${a.category === c ? 'selected' : ''}>${c}</option>`).join('')}
+              ${['Arbitration', 'Mediation', 'Negotiation', 'Guest Articles', 'Foreign Publications'].map(c => `<option ${a.category === c ? 'selected' : ''}>${c}</option>`).join('')}
             </select>
           </label>
         </div>
