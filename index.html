@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TUNC Research &amp; Insights | Thammasat University Negotiations Club</title>
+  <meta name="description" content="Institutional research, case commentary, and strategic analysis on international arbitration, mediation, and negotiation by the Thammasat University Negotiations Club." />
+
+  <!-- Editorial Typography: Newsreader (Serif) & IBM Plex Sans (Sans-serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#111111',
+            graphite: '#595959',
+            hairline: '#DCDCDC',
+            stoneband: '#F6F6F5',
+            charcoal: '#161616',
+            crimson: '#DB0011',
+            crimsonDark: '#B0000D'
+          },
+          fontFamily: {
+            serif: ['Newsreader', 'Georgia', 'Times New Roman', 'serif'],
+            sans: ['IBM Plex Sans', '-apple-system', 'BlinkMacSystemFont', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Strict Swiss/Editorial Reset: Zero border-radius, zero shadows */
+    *, *::before, *::after {
+      border-radius: 0px !important;
+      box-shadow: none !important;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: #FFFFFF;
+      color: #111111;
+    }
+
+    body {
+      font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: #111111;
+      background-color: #FFFFFF;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* Editorial Reading Typography */
+    .article-prose p {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.1875rem;
+      line-height: 1.78;
+      color: #1A1A1A;
+      margin-bottom: 1.45rem;
+    }
+
+    .article-prose p:first-of-type {
+      font-size: 1.25rem;
+      color: #111111;
+    }
+
+    /* Subtle Editorial Portrait Treatment */
+    .board-portrait {
+      filter: grayscale(15%);
+      transition: filter 200ms ease;
+    }
+    .board-card:hover .board-portrait {
+      filter: grayscale(0%);
+    }
+
+    /* Clean Line Clamp */
+    .clamp-3 {
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-white text-ink selection:bg-crimson selection:text-white">
+  <div id="app" class="min-h-screen flex flex-col"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script src="portal.js"></script>
+</body>
+</html>
