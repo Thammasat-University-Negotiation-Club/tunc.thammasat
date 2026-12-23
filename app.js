@@ -394,21 +394,16 @@ function renderHomeView() {
           </div>
 
           <!-- Filter Bar with Sharp Active Underline -->
-          <div class="flex flex-wrap items-center gap-x-6 gap-y-2 -mb-[17px]">
-  ${['All', 'Arbitration', 'Mediation', 'Negotiation', 'Guest Articles', 'Foreign Publications'].map(cat => `
-    <button
-      type="button"
-      onclick="setCategory('${cat}')"
-      class="pb-4 text-xs font-medium uppercase tracking-[0.1em] border-b-2 transition-colors ${
-        activeCategory === cat
-          ? 'border-crimson text-ink font-semibold'
-          : 'border-transparent text-graphite hover:text-ink'
-      }"
-    >
-      ${cat}
-    </button>
-  `).join('')}
-</div>
+          <div class="flex flex-wrap items-center justify-between md:justify-end gap-6">
+            <div class="flex flex-wrap items-center gap-x-6 gap-y-2 -mb-[17px]">
+              ${['All', 'Arbitration', 'Mediation', 'Negotiation', 'Guest Articles', 'Foreign Publications'].map(cat => `
+                <button
+                  type="button"
+                  onclick="setCategory('${cat}')"
+                  class="pb-4 text-xs font-medium uppercase tracking-[0.1em] border-b-2 transition-colors ${
+                    activeCategory === cat
+                      ? 'border-crimson text-ink font-semibold'
+                      : 'border-transparent text-graphite hover:text-ink'
                   }"
                 >
                   ${cat}
@@ -427,7 +422,6 @@ function renderHomeView() {
             <button type="button" onclick="clearSearch()" class="text-crimson hover:underline">Clear search</button>
           </div>
         ` : ''}
-
         <!-- 3-Column Hairline Editorial Grid -->
         ${filtered.length > 0 ? `
           <div class="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-9 gap-y-12">
