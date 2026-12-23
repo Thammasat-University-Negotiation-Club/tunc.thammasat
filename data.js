@@ -4,8 +4,8 @@ window.SITE_DATA = {
     "shortName": "TUNC",
     "publicationName": "Research & Insights",
     "clubFullName": "Thammasat University Negotiations Club",
-    "issueLabel": "Issue No. 01 - December 2026",
-    "scopeLabel": "Arbitration • Mediation • Negotiation",
+    "issueLabel": "Issue No. 01 โ€” December 2026",
+    "scopeLabel": "Arbitration โ€ข Mediation โ€ข Negotiation",
     "footerDescription": "An independent student-edited legal publication of the Thammasat University Negotiations Club, Faculty of Law, examining international commercial arbitration, mediation, and cross-border negotiation practice across ASEAN.",
     "submissionEmail": "editorial@tunc-thammasat.org",
     "linkedinUrl": "https://www.linkedin.com",
@@ -70,7 +70,7 @@ window.SITE_DATA = {
         "Regional counterparties contracting with Singapore-based or signatory-state entities can already structure settlements to capture direct enforcement benefits.",
         "Multi-tiered mediation-arbitration clauses require strict time limits to prevent tactical delay."
       ],
-      "body": "Historically, corporate counsel in Southeast Asia treated international mediation as a low-stakes preliminary step rather than a conclusive dispute resolution forum. The structural reason was straightforward: even after a successful mediation, a defaulting counterparty could force the prevailing party back into domestic litigation to enforce the settlement agreement as a standard contract.\n\nThe United Nations Convention on International Settlement Agreements Resulting from Mediation, the Singapore Convention, was designed to close that enforcement gap, offering mediated settlements a streamlined cross-border track analogous to the New York Convention for arbitral awards.\n\nFor Thai enterprises operating across ASEAN supply chains, the practical impact is already visible. Even where domestic ratification processes vary across member states, Thai companies regularly execute commercial agreements with counterparties holding assets in signatory jurisdictions. Pairing Thailand's domestic Dispute Mediation Act B.E. 2562 (2019) with well-drafted international settlement terms allows counsel to preserve long-term commercial relationships without surrendering enforceability.\n\nDrafting discipline remains essential. Multi-tiered clauses that mandate mediation prior to arbitration must specify clear commencement triggers and fixed 30- to 45-day windows so that a reluctant respondent cannot weaponize mediation as a jurisdictional barrier."
+      "body": "Historically, corporate counsel in Southeast Asia treated international mediation as a low-stakes preliminary step rather than a conclusive dispute resolution forum. The structural reason was straightforward: even after a successful mediation, a defaulting counterparty could force the prevailing party back into domestic litigation to enforce the settlement agreement as a standard contract.\n\nThe United Nations Convention on International Settlement Agreements Resulting from Mediation, ”the Singapore Convention,” was designed to close that enforcement gap, offering mediated settlements a streamlined cross-border track analogous to the New York Convention for arbitral awards.\n\nFor Thai enterprises operating across ASEAN supply chains, the practical impact is already visible. Even where domestic ratification processes vary across member states, Thai companies regularly execute commercial agreements with counterparties holding assets in signatory jurisdictions. Pairing Thailand's domestic Dispute Mediation Act B.E. 2562 (2019) with well-drafted international settlement terms allows counsel to preserve long-term commercial relationships without surrendering enforceability.\n\nDrafting discipline remains essential. Multi-tiered clauses that mandate mediation prior to arbitration must specify clear commencement triggers and fixed 30- to 45-day windows so that a reluctant respondent cannot weaponize mediation as a jurisdictional barrier."
     },
     {
       "id": "thai-court-enforcement-arbitral-awards",
@@ -122,7 +122,7 @@ window.SITE_DATA = {
       "takeaways": [
         "Emergency arbitrators deliver interim status-quo orders within two weeks, well ahead of standard three-member tribunal constitution.",
         "High rates of voluntary compliance stem from parties' reluctance to alienate the eventual merits tribunal.",
-        "Where third-party banks must be bound immediately, such as restraining a performance bond call, domestic courts remain indispensable."
+        "Where third-party banks must be bound immediatelyโ€”such as restraining a performance bond callโ€”domestic courts remain indispensable."
       ],
       "body": "When a counterparty threatens to call an on-demand performance bond or dissipate key commercial assets, waiting ninety days to constitute a full arbitral tribunal can render final relief academic. The ICC Emergency Arbitrator Rules address this gap by enabling the appointment of a sole emergency arbitrator within days and a binding order within fifteen days.\n\nDespite its procedural speed, emergency arbitration presents a recurring strategic dilemma: enforceability against third parties. Because an emergency arbitrator's authority derives from the arbitration agreement, the order binds only the contracting partiesโ€”not local banks, registries, or asset custodians.\n\nIn practice, parties frequently comply voluntarily with emergency orders to avoid adverse cost awards or credibility damage before the merits tribunal. Nevertheless, where an immediate freezing order against a financial institution is required, parallel recourse to domestic courts for interim protective measures remains the decisive tactical option."
     },
