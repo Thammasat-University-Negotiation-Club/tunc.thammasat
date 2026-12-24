@@ -10,7 +10,7 @@ window.SITE_DATA = {
     "submissionEmail": "editorial@tunc-thammasat.org",
     "linkedinUrl": "https://www.linkedin.com",
     "instagramUrl": "https://www.instagram.com",
-    "logoImage": ""
+    "logoImage": "https://tu.ac.th/app/uploads/2024/06/tu_logo.png"
   },
   "editorialBoard": [
     {
