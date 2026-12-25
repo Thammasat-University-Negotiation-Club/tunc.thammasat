@@ -148,48 +148,45 @@ function render() {
   if (!app) return;
 
   app.innerHTML = `
-    <!-- 1. TOP 3PX CRIMSON RULE -->
-    <div class="w-full h-[3px] bg-crimson"></div>
-
-    <!-- 2. SINGLE-ROW INSTITUTIONAL MASTHEAD -->
-    <header class="sticky top-0 z-30 bg-white border-b border-hairline">
+   <!-- SINGLE-ROW INSTITUTIONAL MASTHEAD (DEEP RED) -->
+    <header class="sticky top-0 z-30 bg-[#A31D24] text-white border-b border-[#80141B]">
       <div class="max-w-[1200px] mx-auto px-5 sm:px-8">
         <div class="h-16 flex items-center justify-between gap-6">
           <!-- Brand Lockup -->
           <a href="#top" onclick="goHome(); return false;" class="flex items-center gap-3 min-w-0 group">
             ${renderBrandMark()}
-            <span class="font-sans font-bold text-base tracking-[0.06em] text-ink">${esc(siteData.brand.shortName)}</span>
-            <span class="h-4 w-[1px] bg-hairline shrink-0"></span>
-            <span class="font-sans font-normal text-sm text-graphite truncate group-hover:text-ink transition-colors">${esc(siteData.brand.publicationName)}</span>
+            <span class="font-sans font-bold text-base tracking-[0.06em] text-white">${esc(siteData.brand.shortName)}</span>
+            <span class="h-4 w-[1px] bg-white/35 shrink-0"></span>
+            <span class="font-sans font-normal text-sm text-white/90 truncate group-hover:text-white transition-colors">${esc(siteData.brand.publicationName)}</span>
           </a>
 
           <!-- Desktop Navigation -->
           <div class="hidden lg:flex items-center gap-7">
-            <nav class="flex items-center gap-6 text-[13px] font-medium text-ink">
-              <button type="button" onclick="navigateCategory('All')" class="hover:text-crimson transition-colors ${currentView === 'home' && activeCategory === 'All' ? 'text-crimson' : ''}">All Research</button>
-              <button type="button" onclick="navigateCategory('Arbitration')" class="hover:text-crimson transition-colors ${currentView === 'home' && activeCategory === 'Arbitration' ? 'text-crimson' : ''}">Arbitration</button>
-              <button type="button" onclick="navigateCategory('Mediation')" class="hover:text-crimson transition-colors ${currentView === 'home' && activeCategory === 'Mediation' ? 'text-crimson' : ''}">Mediation</button>
-              <button type="button" onclick="navigateCategory('Negotiation')" class="hover:text-crimson transition-colors ${currentView === 'home' && activeCategory === 'Negotiation' ? 'text-crimson' : ''}">Negotiation</button>
-              <button type="button" onclick="scrollToSection('editorial-board')" class="hover:text-crimson transition-colors">Editorial Board</button>
-              <button type="button" onclick="openSubmitModal()" class="hover:text-crimson transition-colors">Submit</button>
+            <nav class="flex items-center gap-6 text-[13px] font-medium text-white/90">
+              <button type="button" onclick="navigateCategory('All')" class="hover:text-white transition-colors ${currentView === 'home' && activeCategory === 'All' ? 'text-white font-semibold' : ''}">All Research</button>
+              <button type="button" onclick="navigateCategory('Arbitration')" class="hover:text-white transition-colors ${currentView === 'home' && activeCategory === 'Arbitration' ? 'text-white font-semibold' : ''}">Arbitration</button>
+              <button type="button" onclick="navigateCategory('Mediation')" class="hover:text-white transition-colors ${currentView === 'home' && activeCategory === 'Mediation' ? 'text-white font-semibold' : ''}">Mediation</button>
+              <button type="button" onclick="navigateCategory('Negotiation')" class="hover:text-white transition-colors ${currentView === 'home' && activeCategory === 'Negotiation' ? 'text-white font-semibold' : ''}">Negotiation</button>
+              <button type="button" onclick="scrollToSection('editorial-board')" class="hover:text-white transition-colors">Editorial Board</button>
+              <button type="button" onclick="openSubmitModal()" class="hover:text-white transition-colors">Submit</button>
             </nav>
 
-            <!-- Inline Search Toggle -->
-            <div class="flex items-center border-l border-hairline pl-5">
+            <!-- Inline Search Bar -->
+            <div class="flex items-center border-l border-white/25 pl-5">
               ${searchOpen ? `
-                <div class="flex items-center border-b border-ink pb-0.5">
+                <div class="flex items-center border-b border-white/75 pb-0.5">
                   <input
                     id="masthead-search"
                     type="text"
                     value="${esc(searchQuery)}"
                     oninput="updateSearch(this.value)"
                     placeholder="Search archive..."
-                    class="w-40 text-xs text-ink bg-transparent focus:outline-none placeholder:text-graphite"
+                    class="w-40 text-xs text-white bg-transparent focus:outline-none placeholder:text-white/75"
                   />
-                  <button type="button" onclick="toggleSearch(false)" class="text-graphite hover:text-ink ml-1.5 text-xs" aria-label="Close search">&times;</button>
+                  <button type="button" onclick="toggleSearch(false)" class="text-white/80 hover:text-white ml-1.5 text-xs" aria-label="Close search">&times;</button>
                 </div>
               ` : `
-                <button type="button" onclick="toggleSearch(true)" class="text-graphite hover:text-ink transition-colors p-1" aria-label="Search">
+                <button type="button" onclick="toggleSearch(true)" class="text-white/85 hover:text-white transition-colors p-1" aria-label="Search">
                   <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
                     <circle cx="11" cy="11" r="7" />
                     <path stroke-linecap="square" d="M20 20l-3.5-3.5" />
@@ -200,7 +197,7 @@ function render() {
           </div>
 
           <!-- Mobile Menu Trigger -->
-          <button type="button" onclick="toggleMobileNav()" class="lg:hidden p-2 text-ink" aria-label="Menu">
+          <button type="button" onclick="toggleMobileNav()" class="lg:hidden p-2 text-white" aria-label="Menu">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
               <path stroke-linecap="square" d="${mobileNavOpen ? 'M6 6l12 12M6 18L18 6' : 'M4 7h16M4 12h16M4 17h16'}" />
             </svg>
@@ -210,23 +207,23 @@ function render() {
 
       <!-- Mobile Navigation Drawer -->
       ${mobileNavOpen ? `
-        <div class="lg:hidden border-t border-hairline bg-white px-5 py-5 space-y-4">
-          <div class="border-b border-hairline pb-3">
+        <div class="lg:hidden border-t border-white/20 bg-[#8E181E] px-5 py-5 space-y-4">
+          <div class="border-b border-white/20 pb-3">
             <input
               type="text"
               value="${esc(searchQuery)}"
               oninput="updateSearch(this.value)"
               placeholder="Search research archive..."
-              class="w-full border border-hairline px-3 py-2 text-sm text-ink focus:outline-none focus:border-ink"
+              class="w-full border border-white/30 bg-white/10 px-3 py-2 text-sm text-white placeholder:text-white/70 focus:outline-none focus:border-white"
             />
           </div>
-          <nav class="flex flex-col space-y-3 text-sm font-medium text-ink">
-            <button type="button" onclick="navigateCategory('All'); toggleMobileNav();" class="text-left hover:text-crimson">All Research</button>
-            <button type="button" onclick="navigateCategory('Arbitration'); toggleMobileNav();" class="text-left hover:text-crimson">Arbitration</button>
-            <button type="button" onclick="navigateCategory('Mediation'); toggleMobileNav();" class="text-left hover:text-crimson">Mediation</button>
-            <button type="button" onclick="navigateCategory('Negotiation'); toggleMobileNav();" class="text-left hover:text-crimson">Negotiation</button>
-            <button type="button" onclick="scrollToSection('editorial-board'); toggleMobileNav();" class="text-left hover:text-crimson">Editorial Board</button>
-            <button type="button" onclick="openSubmitModal(); toggleMobileNav();" class="text-left text-crimson">Submit a Manuscript</button>
+          <nav class="flex flex-col space-y-3 text-sm font-medium text-white/90">
+            <button type="button" onclick="navigateCategory('All'); toggleMobileNav();" class="text-left hover:text-white">All Research</button>
+            <button type="button" onclick="navigateCategory('Arbitration'); toggleMobileNav();" class="text-left hover:text-white">Arbitration</button>
+            <button type="button" onclick="navigateCategory('Mediation'); toggleMobileNav();" class="text-left hover:text-white">Mediation</button>
+            <button type="button" onclick="navigateCategory('Negotiation'); toggleMobileNav();" class="text-left hover:text-white">Negotiation</button>
+            <button type="button" onclick="scrollToSection('editorial-board'); toggleMobileNav();" class="text-left hover:text-white">Editorial Board</button>
+            <button type="button" onclick="openSubmitModal(); toggleMobileNav();" class="text-left text-white font-semibold">Submit a Manuscript</button>
           </nav>
         </div>
       ` : ''}
