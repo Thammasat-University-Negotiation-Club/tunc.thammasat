@@ -547,7 +547,7 @@ function renderArticleReadingView() {
 
         ${externalDoc ? `
           <a href="${esc(externalDoc)}" target="_blank" rel="noopener noreferrer" class="mt-6 flex items-center justify-center gap-2 bg-crimson hover:bg-crimsonDark text-white py-3.5 px-6 text-xs font-semibold uppercase tracking-[0.12em] transition-colors">
-            <span>Read Full Paper on Google Docs</span>
+            <span>${/\.pdf(\?|$)/i.test(externalDoc) || /drive\.google\.com\/file/i.test(externalDoc) ? 'Read Full Paper (PDF)' : 'Read Full Paper on Google Docs'}</span>
             <span aria-hidden="true">&nearr;</span>
           </a>
         ` : ''}
