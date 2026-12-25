@@ -606,8 +606,8 @@ function renderSubmitModal() {
           </p>
           <div class="bg-stoneband border-l-[3px] border-crimson p-4 text-xs text-ink space-y-1.5">
             <div><span class="font-semibold">Length:</span> 800 to 1,500 words</div>
-            <div><span class="font-semibold">Format:</span> Microsoft Word (.docx) or Google Docs link</div>
-            <div><span class="font-semibold">Required:</span> Headline, 2–3 key takeaways, and author affiliation</div>
+<div><span class="font-semibold">Format:</span> PDF (.pdf), Microsoft Word (.docx), or Google Docs link</div>            
+<div><span class="font-semibold">Required:</span> Headline, 2–3 key takeaways, and author affiliation</div>
           </div>
           <p class="text-xs">
             Direct submissions and editorial inquiries to:
