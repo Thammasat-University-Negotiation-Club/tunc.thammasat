@@ -293,9 +293,6 @@ function renderArticlesTab() {
           <div class="text-xs font-semibold uppercase tracking-[0.1em] text-ink">Option A: Link a Google Doc or PDF (Optional)</div>
 <p class="mt-1 text-xs text-graphite">Paste a Google Docs or Google Drive PDF share link set to “Anyone with the link can view” (or any direct https:// PDF link).</p>
 ${field('docUrl', 'Google Docs or PDF URL', a.docUrl || '', 'input', 'url', 'https://docs.google.com/... or https://drive.google.com/file/d/.../view')}
-          <p class="mt-1 text-xs text-graphite">Paste a Google Docs share link set to “Anyone with the link can view”. The site automatically pulls Page 1 as a cover and adds a “Read Full Paper” button.</p>
-          ${field('docUrl', 'Google Docs URL', a.docUrl || '', 'input', 'url', 'https://docs.google.com/document/d/.../view')}
-        </div>
 
         <div class="mt-6 pt-5 border-t border-hairline">
           <div class="text-xs font-semibold uppercase tracking-[0.1em] text-ink">Option B: Publish Text Directly on the Site (Optional)</div>
